@@ -2,6 +2,15 @@
 [![Docs](https://img.shields.io/badge/docs-%F0%9F%93%84-yellow)](https://docs.openzeppelin.com/stellar-contracts)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/OpenZeppelin/stellar-contracts)
 
+# Soroban Escrow Contracts
+
+> **Derivative of [`OpenZeppelin/stellar-contracts`](https://github.com/OpenZeppelin/stellar-contracts)** (MIT License, original authors OpenZeppelin and contributors — see [LICENSE](LICENSE)).
+
+### Derivative Enhancements (`soroban-escrow-contracts`)
+- **Conditional Multi-Party Escrow Package ([`packages/escrow`](packages/escrow)):** Added `stellar-escrow` (`EscrowContract`) implementing SEP-41 / Stellar Asset Contract conditional escrow with depositor/arbiter release, voluntary beneficiary refund, post-deadline reclamation (`expire_refund`), and dispute escalation/resolution (`dispute` / `resolve_dispute`), backed by Soroban unit tests (`cargo test -p stellar-escrow`).
+
+---
+
 # OpenZeppelin Stellar Soroban Contracts
 
 > [!Warning]

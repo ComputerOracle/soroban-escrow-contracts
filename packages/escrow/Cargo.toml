@@ -1,0 +1,21 @@
+[package]
+name = "stellar-escrow"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+version.workspace = true
+publish = true
+description = "Conditional multi-party escrow standard primitives for Stellar Soroban contracts."
+
+[package.metadata.stellar]
+cargo_inherit = true
+
+[lib]
+crate-type = ["lib", "cdylib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }

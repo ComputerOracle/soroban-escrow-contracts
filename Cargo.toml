@@ -32,6 +32,7 @@ members = [
     "packages/access",
     "packages/confidential",
     "packages/contract-utils",
+    "packages/escrow",
     "packages/fee-abstraction",
     "packages/finance",
     "packages/governance",
@@ -81,6 +82,7 @@ stellar-access = { path = "packages/access", version = "0.8.0" }
 stellar-accounts = { path = "packages/accounts", version = "0.8.0" }
 stellar-confidential = { path = "packages/confidential", version = "0.8.0" }
 stellar-contract-utils = { path = "packages/contract-utils", version = "0.8.0" }
+stellar-escrow = { path = "packages/escrow", version = "0.8.0" }
 stellar-fee-abstraction = { path = "packages/fee-abstraction", version = "0.8.0" }
 stellar-finance = { path = "packages/finance", version = "0.8.0" }
 stellar-governance = { path = "packages/governance", version = "0.8.0" }
